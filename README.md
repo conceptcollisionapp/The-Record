@@ -2,7 +2,7 @@
 
 **What was said · vs · what the documents showed**
 
-A searchable, self-contained archive of **181 verified cases** where an official account — from a government, agency, or corporation — was later contradicted by evidence: declassified files, court verdicts, inspector-general reports, leaked documents, whistleblower testimony, or the institution's own admission.
+A searchable, self-contained archive of **244 cases** (232 verified across Tiers I–III, plus 12 Tier IV cases where the records themselves were destroyed or sealed) where an official account — from a government, agency, or corporation — was later contradicted by evidence: declassified files, court verdicts, inspector-general reports, leaked documents, whistleblower testimony, or the institution's own admission.
 
 **Live site:** (https://conceptcollisionapp.github.io/The-Record/)
 
@@ -25,12 +25,13 @@ Every case is graded by how far its evidence actually goes:
 | **I — On the record** | Admitted, declassified, or decided in court. Settled. |
 | **II — Documented but contested** | Strong documentary evidence; the official side disputes scope or framing (e.g. settlements without admission, split science). |
 | **III — Partial / unresolved** | The cover story shifted or a program was later admitted, but the full popular claim remains unproven. |
+| **IV — Trail destroyed / sealed** | The destruction, erasure, or withholding of records is itself documented (a shredding order, an erased tape, files withheld from an inquiry), but what those records held cannot be verified. |
 
-The tiers are the honesty mechanism. A $21B settlement without an admission of wrongdoing is not the same as a guilty plea, and the archive refuses to flatten that difference. Heavily redacted releases count as evidence — a document the government releases but blacks out is itself confirmation the program existed — but rumors without paper do not.
+The tiers are the honesty mechanism. A $21B settlement without an admission of wrongdoing is not the same as a guilty plea, and the archive refuses to flatten that difference. Heavily redacted releases count as evidence — a document the government releases but blacks out is itself confirmation the program existed — but rumors without paper do not. Tier IV follows the same rule: the *gap* has to be on the record. "They hid it so well there's no trace" is not evidence; "they ordered the files shredded in 1973, and here is the order" is.
 
 ## What's inside
 
-181 cases across six categories: **War & Intelligence · Corporate · Surveillance · Medical & Human Experiments · Civil Liberties · Nuclear** — from Tulsa (hidden 80 years) and Project Iceworm to Operation Popeye, the Church Rock uranium spill, HTLINGUAL, and DBCP. Famous cases sit beside ones almost nobody has heard of; the obscure ones are the point.
+244 cases across six categories: **War & Intelligence · Corporate · Surveillance · Medical & Human Experiments · Civil Liberties · Nuclear** — from Tulsa (hidden 80 years) and Project Iceworm to Operation Popeye, the Church Rock uranium spill, HTLINGUAL, and DBCP. Famous cases sit beside ones almost nobody has heard of; the obscure ones are the point.
 
 Features: full-text search, filter by tier / category / decade, sort by evidence tier, longest cover-up, most recently revealed, or year.
 
