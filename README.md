@@ -2,7 +2,7 @@
 
 **What was said · vs · what the documents showed**
 
-A searchable, self-contained archive of **243 cases** (231 verified across Tiers I–III, plus 12 Tier IV cases where the records themselves were destroyed or sealed) where an official account — from a government, agency, or corporation — was later contradicted by evidence: declassified files, court verdicts, inspector-general reports, leaked documents, whistleblower testimony, or the institution's own admission.
+A searchable, self-contained archive of **244 cases** (232 verified across Tiers I–III, plus 12 Tier IV cases where the records themselves were destroyed or sealed) where an official account — from a government, agency, or corporation — was later contradicted by evidence: declassified files, court verdicts, inspector-general reports, leaked documents, whistleblower testimony, or the institution's own admission.
 
 **Live site:** (https://conceptcollisionapp.github.io/The-Record/)
 
@@ -31,7 +31,7 @@ The tiers are the honesty mechanism. A $21B settlement without an admission of w
 
 ## What's inside
 
-243 cases across six categories: **War & Intelligence · Corporate · Surveillance · Medical & Human Experiments · Civil Liberties · Nuclear** — from Tulsa (hidden 80 years) and Project Iceworm to Operation Popeye, the Church Rock uranium spill, HTLINGUAL, and DBCP. Famous cases sit beside ones almost nobody has heard of; the obscure ones are the point.
+244 cases across six categories: **War & Intelligence · Corporate · Surveillance · Medical & Human Experiments · Civil Liberties · Nuclear** — from Tulsa (hidden 80 years) and Project Iceworm to Operation Popeye, the Church Rock uranium spill, HTLINGUAL, and DBCP. Famous cases sit beside ones almost nobody has heard of; the obscure ones are the point.
 
 Features: full-text search, filter by tier / category / decade, sort by evidence tier, longest cover-up, most recently revealed, or year.
 
