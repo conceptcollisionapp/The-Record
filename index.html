@@ -45,6 +45,11 @@
   .tierkey.t2{border-left-color:var(--t2)} .tierkey.t2 .h{color:var(--t2)}
   .tierkey.t3{border-left-color:var(--t3)} .tierkey.t3 .h{color:var(--t3)}
   .tierkey.t4{border-left-color:var(--t4);border-left-style:dashed} .tierkey.t4 .h{color:var(--t4)}
+  .tierkey{cursor:pointer;transition:background .15s,box-shadow .15s}
+  .tierkey:hover,.tierkey:focus-visible{background:var(--paper);box-shadow:0 0 0 1px var(--rule);outline:none}
+  .tierkey.on{box-shadow:0 0 0 2px currentColor;background:var(--paper)}
+  .tierkey.t1.on{color:var(--stamp)} .tierkey.t2.on{color:var(--t2)} .tierkey.t3.on{color:var(--t3)} .tierkey.t4.on{color:var(--t4)}
+  .tierkey.on .d{color:var(--ink-soft)}
 
   .controls{max-width:1100px;margin:22px auto 0;padding:0 22px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
   .search{flex:1 1 260px;position:relative;min-width:220px}
@@ -133,10 +138,10 @@
 
 <div id="archiveView">
 <div class="tiers">
-  <div class="tierkey t1"><div class="h">Tier I — On the record</div><div class="d">Admitted, declassified, or decided in court. A trail you can pull.</div></div>
-  <div class="tierkey t2"><div class="h">Tier II — Documented · contested</div><div class="d">Strong documentary evidence; the official side disputes the scope or framing.</div></div>
-  <div class="tierkey t3"><div class="h">Tier III — Partial · unresolved</div><div class="d">The cover story shifted, or a program was later admitted, but the full claim is unproven.</div></div>
-  <div class="tierkey t4"><div class="h">Tier IV — Trail destroyed · sealed</div><div class="d">The shredding, erasure, or withholding is on the record; what the records held is not. Rumors with no documented gap stay out.</div></div>
+  <div class="tierkey t1" data-tier="1" role="button" tabindex="0" aria-pressed="false" title="Show only Tier I cases"><div class="h">Tier I — On the record</div><div class="d">Admitted, declassified, or decided in court. A trail you can pull.</div></div>
+  <div class="tierkey t2" data-tier="2" role="button" tabindex="0" aria-pressed="false" title="Show only Tier II cases"><div class="h">Tier II — Documented · contested</div><div class="d">Strong documentary evidence; the official side disputes the scope or framing.</div></div>
+  <div class="tierkey t3" data-tier="3" role="button" tabindex="0" aria-pressed="false" title="Show only Tier III cases"><div class="h">Tier III — Partial · unresolved</div><div class="d">The cover story shifted, or a program was later admitted, but the full claim is unproven.</div></div>
+  <div class="tierkey t4" data-tier="4" role="button" tabindex="0" aria-pressed="false" title="Show only Tier IV cases"><div class="h">Tier IV — Trail destroyed · sealed</div><div class="d">The shredding, erasure, or withholding is on the record; what the records held is not. Rumors with no documented gap stay out.</div></div>
 </div>
 
 <div class="controls">
@@ -604,6 +609,18 @@ list.addEventListener('click',e=>{
   if(f&&f.dataset.slug)location.hash='file/'+f.dataset.slug;
 });
 window.addEventListener('hashchange',route);
+// The four tier boxes at the top work as filters: tap one to show only that tier, tap it again to show all.
+const tierKeys=[...document.querySelectorAll('.tierkey[data-tier]')];
+function markTierKeys(){tierKeys.forEach(k=>{const on=k.dataset.tier===tierSel.value;k.classList.toggle('on',on);k.setAttribute('aria-pressed',on);});}
+function pickTier(t){
+  tierSel.value=(tierSel.value===t?'':t);
+  if(location.hash.startsWith('#file/')) location.hash='';
+  render(); markTierKeys();
+  document.querySelector('.controls').scrollIntoView({behavior:'smooth',block:'start'});
+}
+tierKeys.forEach(k=>{k.addEventListener('click',()=>pickTier(k.dataset.tier));
+  k.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pickTier(k.dataset.tier);}});});
+tierSel.addEventListener('change',markTierKeys);
 render();
 route();
 </script>
